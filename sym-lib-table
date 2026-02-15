@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TPS65131TRGERQ1")(type "KiCad")(uri "${KIPRJMOD}/library/ul_TPS65131TRGERQ1/KiCADv6/2026-02-13_19-59-42.kicad_sym")(options "")(descr ""))
+  (lib (name "PQ25792RQMR")(type "KiCad")(uri "${KIPRJMOD}/library/ul_PQ25792RQMR/KiCADv6/2026-02-13_19-58-46.kicad_sym")(options "")(descr ""))
+  (lib (name "PTPS25751DREFR")(type "KiCad")(uri "${KIPRJMOD}/library/ul_PTPS25751DREFR/KiCADv6/2026-02-13_19-55-34.kicad_sym")(options "")(descr ""))
+  (lib (name "M4C1294NCPDTI3/")(type "KiCad")(uri "${KIPRJMOD}/library/ul_TM4C1294NCPDTI3/KiCADv6/2026-02-13_19-53-55.kicad_sym")(options "")(descr ""))
+  (lib (name "PBQ41Z50RSNT")(type "KiCad")(uri "${KIPRJMOD}/library/ul_PBQ41Z50RSNT/KiCADv6/2026-02-13_20-41-26.kicad_sym")(options "")(descr ""))
+)
