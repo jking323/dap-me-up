@@ -6899,6 +6899,12 @@
 		(uuid "278d2f11-f65e-40ba-95b5-ea9db5a75575")
 	)
 	(junction
+		(at 156.21 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a0f6a5a-e489-4089-bb55-11762edeaae5")
+	)
+	(junction
 		(at 445.77 281.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7980,7 +7986,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 52.07) (xy 156.21 81.28)
+			(xy 156.21 52.07) (xy 156.21 78.74)
 		)
 		(stroke
 			(width 0)
@@ -8077,6 +8083,16 @@
 			(type default)
 		)
 		(uuid "1a79b3c8-27ed-4816-802e-c6238b5e71cf")
+	)
+	(wire
+		(pts
+			(xy 152.4 36.83) (xy 172.72 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1af38eaf-5b50-4885-9289-703799c5e2ea")
 	)
 	(wire
 		(pts
@@ -8947,6 +8963,16 @@
 			(type default)
 		)
 		(uuid "4fb53378-ea62-411f-b349-b58478f806e8")
+	)
+	(wire
+		(pts
+			(xy 156.21 78.74) (xy 156.21 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe76546-589c-4c37-ad08-d6e7c0494730")
 	)
 	(wire
 		(pts
@@ -10470,6 +10496,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 78.74) (xy 156.21 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3602830-03ae-4797-9330-6ac1e700df7f")
+	)
+	(wire
+		(pts
 			(xy 76.2 31.75) (xy 72.39 31.75)
 		)
 		(stroke
@@ -10537,6 +10573,16 @@
 			(type default)
 		)
 		(uuid "b5915c41-f22c-43c9-8de5-fde868a19520")
+	)
+	(wire
+		(pts
+			(xy 172.72 41.91) (xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b42713-6ce1-45d7-b153-711ecf8b2a1e")
 	)
 	(wire
 		(pts
@@ -12096,6 +12142,28 @@
 			)
 		)
 	)
+	(global_label "PLUG_FLIP"
+		(shape input)
+		(at 172.72 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5c3991f-c174-4a83-a3be-f1150c8972dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.5629 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "I2C_MCU_IRQ"
 		(shape bidirectional)
 		(at 71.12 160.02 180)
@@ -12875,6 +12943,76 @@
 			(project "DAP"
 				(path "/6a04b9bd-a266-4aec-8c01-458a117283d2/4e238875-4e2b-4c61-996f-fce357ae8483"
 					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 172.72 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b331780-660f-4927-b623-de538a31f146")
+		(property "Reference" "R41"
+			(at 175.26 38.0999 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 175.26 40.6399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 172.72 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 172.72 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df01663c-32d0-4edd-bb8e-ded1032eab09")
+		)
+		(pin "2"
+			(uuid "ba3a9d9b-9367-4875-b588-51f1907437e4")
+		)
+		(instances
+			(project "DAP"
+				(path "/6a04b9bd-a266-4aec-8c01-458a117283d2/4e238875-4e2b-4c61-996f-fce357ae8483"
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -17988,10 +18126,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b881e8d7-fa06-4cca-8522-260515c382f8")
+			(uuid "b881e8d7-fa06-4cca-8522-260515c382f9")
 		)
 		(pin "2"
-			(uuid "f632894a-ce7e-4a39-979e-2f80c1500230")
+			(uuid "f632894a-ce7e-4a39-979e-2f80c1500231")
 		)
 		(instances
 			(project ""
@@ -20595,10 +20733,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "fc4e9ed0-f25c-496f-adea-3559cd89b4ae")
+			(uuid "fc4e9ed0-f25c-496f-adea-3559cd89b4af")
 		)
 		(pin "1"
-			(uuid "aaae8e03-549a-41ec-b5f6-5fb07dc6807f")
+			(uuid "aaae8e03-549a-41ec-b5f6-5fb07dc68080")
 		)
 		(instances
 			(project ""
