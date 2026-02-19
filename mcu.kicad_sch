@@ -8398,10 +8398,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "58683ed8-85b4-4cb8-a5fa-22a68c0b635a")
+			(uuid "58683ed8-85b4-4cb8-a5fa-22a68c0b635b")
 		)
 		(pin "2"
-			(uuid "db205afb-c993-41bf-90da-9f9c791998d6")
+			(uuid "db205afb-c993-41bf-90da-9f9c791998d7")
 		)
 		(instances
 			(project ""
@@ -9255,7 +9255,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 347.98 54.61 0)
 			(effects
 				(font

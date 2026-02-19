@@ -7235,7 +7235,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 265.43 163.83 0)
 			(effects
 				(font
@@ -7380,7 +7380,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 308.61 163.83 0)
 			(effects
 				(font
@@ -7555,16 +7555,16 @@
 			)
 		)
 		(pin "R2"
-			(uuid "74671911-be38-455b-ae1a-956d97a009c0")
+			(uuid "74671911-be38-455b-ae1a-956d97a009c1")
 		)
 		(pin "T"
-			(uuid "8d82b1e6-0d34-4a1a-9c4d-2cda369322b2")
+			(uuid "8d82b1e6-0d34-4a1a-9c4d-2cda369322b3")
 		)
 		(pin "R1"
-			(uuid "87b492fe-7279-4880-8a36-732cf6679741")
+			(uuid "87b492fe-7279-4880-8a36-732cf6679742")
 		)
 		(pin "S"
-			(uuid "5774cd36-d6bd-49f5-9970-291a3adae325")
+			(uuid "5774cd36-d6bd-49f5-9970-291a3adae326")
 		)
 		(instances
 			(project ""
@@ -7664,7 +7664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 284.48 187.96 0)
 			(effects
 				(font
@@ -7796,7 +7796,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 90.17 288.29 0)
 			(effects
 				(font
@@ -8135,7 +8135,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 306.07 144.78 0)
 			(effects
 				(font
@@ -8280,7 +8280,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 147.32 350.52 0)
 			(effects
 				(font
@@ -8997,16 +8997,16 @@
 			)
 		)
 		(pin "R2"
-			(uuid "74671911-be38-455b-ae1a-956d97a009c0")
+			(uuid "74671911-be38-455b-ae1a-956d97a009c2")
 		)
 		(pin "T"
-			(uuid "8d82b1e6-0d34-4a1a-9c4d-2cda369322b2")
+			(uuid "8d82b1e6-0d34-4a1a-9c4d-2cda369322b4")
 		)
 		(pin "R1"
-			(uuid "87b492fe-7279-4880-8a36-732cf6679741")
+			(uuid "87b492fe-7279-4880-8a36-732cf6679743")
 		)
 		(pin "S"
-			(uuid "5774cd36-d6bd-49f5-9970-291a3adae325")
+			(uuid "5774cd36-d6bd-49f5-9970-291a3adae327")
 		)
 		(instances
 			(project ""
@@ -9036,7 +9036,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 283.21 116.84 0)
 			(effects
 				(font
@@ -9102,7 +9102,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 132.08 346.71 0)
 			(effects
 				(font
@@ -9582,10 +9582,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "28638747-b8cd-4ce6-8c53-fee40decb346")
+			(uuid "28638747-b8cd-4ce6-8c53-fee40decb347")
 		)
 		(pin "2"
-			(uuid "0a947c06-dd15-49ac-b2ee-73670a054062")
+			(uuid "0a947c06-dd15-49ac-b2ee-73670a054063")
 		)
 		(instances
 			(project ""
@@ -9730,10 +9730,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6e50dcf7-4ea8-429d-ae6b-8395a8f78dce")
+			(uuid "6e50dcf7-4ea8-429d-ae6b-8395a8f78dcf")
 		)
 		(pin "2"
-			(uuid "b36932c2-ac17-4a54-a5bb-d0f32a250747")
+			(uuid "b36932c2-ac17-4a54-a5bb-d0f32a250748")
 		)
 		(instances
 			(project ""
@@ -9839,7 +9839,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 146.05 375.92 0)
 			(effects
 				(font
@@ -9905,7 +9905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 74.93 161.29 0)
 			(effects
 				(font
@@ -10006,10 +10006,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "28638747-b8cd-4ce6-8c53-fee40decb346")
+			(uuid "28638747-b8cd-4ce6-8c53-fee40decb348")
 		)
 		(pin "2"
-			(uuid "0a947c06-dd15-49ac-b2ee-73670a054062")
+			(uuid "0a947c06-dd15-49ac-b2ee-73670a054064")
 		)
 		(instances
 			(project ""
@@ -10451,7 +10451,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "DGND"
 			(at 132.08 322.58 0)
 			(effects
 				(font
